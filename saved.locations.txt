@@ -1,0 +1,16 @@
+
+=== New Location Captured ===
+Latitude: 10.7115259
+Longitude: 75.9985693
+Accuracy: 120523.3792212048 meters
+Google Maps: https://www.google.com/maps/place/10.7115259,75.9985693
+Date: 22Oct2025145956
+
+
+=== New Location Captured ===
+Latitude: 10.7115259
+Longitude: 75.9985693
+Accuracy: 120523.3792212048 meters
+Google Maps: https://www.google.com/maps/place/10.7115259,75.9985693
+Date: 22Oct2025150350
+
